@@ -71,6 +71,6 @@ To practice real-world SQL data analysis and build strong foundational skills re
 MySQL
 SQL (Advanced Level)
 
-📌 Author
+📌 Author:
 Aasish Thapa
 Aspiring Data Analyst
